@@ -1,5 +1,5 @@
 schedule==1.2.0
-requests==2.31.0
+requests==2.33.0
 selenium==4.15.2  # 用于浏览器自动化
 webdriver-manager==4.0.1  # 自动管理浏览器驱动
 
